@@ -1,12 +1,12 @@
 {
  "keeper": "0x0e981FA803EAED7DcE801A8a3e6e9f82C36E354D",
- "started_at": "2026-12-04T08:08:21.178Z",
+ "started_at": "2026-12-04T10:19:08.681Z",
  "contracts": {
   "SandwichRefund": {
    "address": "0x0D1fa49E0d39Ed8a592cB1f87e21BD825a644EFA",
    "last_run": {
-    "started_at": 1796371701,
-    "finished_at": 1796371702,
+    "started_at": 1796379548,
+    "finished_at": 1796379550,
     "resumed": 0,
     "pools": 0,
     "pages": 0,
@@ -855,8 +855,8 @@
   "SandwichRefundDemo": {
    "address": "0x3445CA1fDaEEBe026DAaf19Da4228a96a2444F31",
    "last_run": {
-    "started_at": 1796371704,
-    "finished_at": 1796371704,
+    "started_at": 1796379552,
+    "finished_at": 1796379552,
     "resumed": 0,
     "pools": 0,
     "pages": 0,
@@ -1003,30 +1003,10 @@
    ]
   }
  },
- "finished_at": "2026-12-04T08:08:25.553Z",
+ "finished_at": "2026-12-04T10:19:14.206Z",
  "trigger": "schedule",
- "run_url": "https://github.com/kenil1710/sandwichrefund/actions/runs/47294902590",
+ "run_url": "https://github.com/kenil1710/sandwichrefund/actions/runs/47314729267",
  "history": [
-  {
-   "started_at": "2026-11-12T20:53:51.061Z",
-   "finished_at": "2026-11-12T20:53:55.811Z",
-   "trigger": "schedule",
-   "run_url": "https://github.com/kenil1710/sandwichrefund/actions/runs/43304774129",
-   "runs": {
-    "SandwichRefund": {
-     "submitted": 0,
-     "done": 0,
-     "pages": 0,
-     "pages_failed": 0
-    },
-    "SandwichRefundDemo": {
-     "submitted": 0,
-     "done": 0,
-     "pages": 0,
-     "pages_failed": 0
-    }
-   }
-  },
   {
    "started_at": "2026-11-13T01:54:11.965Z",
    "finished_at": "2026-11-13T01:54:17.657Z",
@@ -2992,6 +2972,26 @@
    "finished_at": "2026-12-04T08:08:25.553Z",
    "trigger": "schedule",
    "run_url": "https://github.com/kenil1710/sandwichrefund/actions/runs/47294902590",
+   "runs": {
+    "SandwichRefund": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 0
+    },
+    "SandwichRefundDemo": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 0
+    }
+   }
+  },
+  {
+   "started_at": "2026-12-04T10:19:08.681Z",
+   "finished_at": "2026-12-04T10:19:14.206Z",
+   "trigger": "schedule",
+   "run_url": "https://github.com/kenil1710/sandwichrefund/actions/runs/47314729267",
    "runs": {
     "SandwichRefund": {
      "submitted": 0,
